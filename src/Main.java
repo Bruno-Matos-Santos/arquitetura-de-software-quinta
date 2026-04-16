@@ -12,6 +12,7 @@ void main() {
             2f);
     produto.setPrice(3f);
     produto.setPrice(4f);
+    productService.create(produto);
 
     productService.listAll();
 
