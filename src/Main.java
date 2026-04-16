@@ -11,7 +11,7 @@ void main() {
             "asas",
             2f);
     produto.setPrice(3f);
-    produto.setPrice(4f);
+    produto.setPrice(5f);
     productService.create(produto);
 
     productService.listAll();
